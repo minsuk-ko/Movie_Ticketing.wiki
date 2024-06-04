@@ -178,12 +178,15 @@ class MemberController(
 
 ### 📷 View
 <details>
-    <summary>Image</summary>
+    <summary>gif</summary>
+
+![change_pw](https://github.com/minsuk-ko/Movie_Ticketing/assets/95620231/244f0ef4-4647-4820-af2e-e230356166e4)
 </details>
 
 ***
 ### ✔️ 회원 탈퇴
 - 비밀번호를 입력하면 DB에 저장된 비밀번호와 비교 후 일치 시 회원탈퇴
+- 회원탈퇴 후 메인 페이지로 이동한다. 
 
 ### 💻 code
 <details>
@@ -225,5 +228,7 @@ class MemberController(
 
 ### 📷 View
 <details>
-    <summary>Image</summary>
+    <summary>gif</summary>
+
+![delete_member](https://github.com/minsuk-ko/Movie_Ticketing/assets/95620231/d48f9686-c33b-4a05-9a47-f3037d97f850)
 </details>
