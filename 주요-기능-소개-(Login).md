@@ -5,7 +5,7 @@
 사용자가 입력한 값과 비교해서 값이 일치할 때 로그인 허용
 - 로그인 성공 시 Session 생성 및 메인 페이지로 이동
 
-### 💻 code
+### 💻 Code
 <details>
     <summary>CustomUserDetailsService</summary>
 
@@ -27,9 +27,10 @@ class CustomUserDetailsService(val memberRepository: MemberRepository) : UserDet
 ```
 
 </details>
+ 
+### 📷 View
+<details>
+    <summary>Image</summary>
 
-***
-### ✔️ PW 찾기
-- 부가 설명
-
-### 💻 code
+![로그인](https://github.com/minsuk-ko/Movie_Ticketing/assets/95620231/8fc6727a-ebce-4f4e-82b9-19f2ab194de5)
+</details>
