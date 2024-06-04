@@ -1,6 +1,8 @@
 # 📌 Member
 ### ✔️ 회원가입
-- 이름과 이메일을 입력
+- 이름, 나이, 이메일을 입력
+- 입력한 이메일로 인증코드를 생성하여 메일 발송
+- 코드 기입란에 입력한 코드가 메일로 전송된 코드와 일치하는지 확인
 - 비밀번호와 비밀번호 확인이 일치한 것을 확인 후 입력한 정보를 DB에 저장
 - 회원가입 완료 후 redirect:/joinComplete 을 통해 회원가입 완료 페이지로 이동
 
@@ -66,7 +68,6 @@ class MemberController(
 ```
 
 </details>
-</details>
 <details>
     <summary>MemberForm</summary>
 
@@ -115,6 +116,16 @@ class MemberService(var memberRepository: MemberRepository){
 
 </details>
 
+### 📷 View
+<details>
+    <summary>Image</summary>
+
+![회원가입](https://github.com/minsuk-ko/Movie_Ticketing/assets/95620231/aede8d19-9fea-40f0-8730-494f25790f1c)
+
+![회원가입완료](https://github.com/minsuk-ko/Movie_Ticketing/assets/95620231/908334a9-258d-4bf5-be77-6a4ffb48fc46)
+</details>
+
+***
 ### ✔️ 비밀번호 변경
 - 로그인을 했을 때 마이페이지로 이동할 수 있다
 - 로그인 시 생성되는 Session 정보를 토대로 회원 정보를 가져옴
@@ -165,6 +176,11 @@ class MemberController(
 
 </details>
 
+### 📷 View
+<details>
+    <summary>Image</summary>
+</details>
+
 ***
 ### ✔️ 회원 탈퇴
 - 비밀번호를 입력하면 DB에 저장된 비밀번호와 비교 후 일치 시 회원탈퇴
@@ -205,4 +221,9 @@ class MemberController(
 
 ```
 
+</details>
+
+### 📷 View
+<details>
+    <summary>Image</summary>
 </details>
